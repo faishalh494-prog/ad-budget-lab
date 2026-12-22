@@ -1,0 +1,50 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+auth.json
+credentials.json
+
+# Generated outputs, local caches, and runtime state
+output.csv
+code/cache/
+code/evaluation/run_state/
+code/evaluation/run_ledger/
+code/evaluation/diag_*/
+code/evaluation/baselines/
+code/evaluation/offline_*/
+code/evaluation/evaluation.md
+code/evaluation/usage_report.md
+code/evaluation/scored_traces.jsonl
+code/evaluation/routing_report.json
+code/evaluation/creative_coverage.json
+code/evaluation/RUN_STATUS.json
+code/evaluation/prompts_manifest.json
+code/evaluation/llm_run_ledger/
+submission-stage/
+*.zip
+
+# Local datasets and databases (do not publish without confirmed rights)
+dataset/
+*.sqlite
+*.sqlite3
+*.db
+
+# IDE / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
